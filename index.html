@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ramadan Prayer Time</title>
+  <link rel="stylesheet" href="./assets/css/style.css" />
+</head>
+<body>
+    <div class="banner">
+        <div class="sub-banner">
+<div class="container">
+
+  <!-- Sehri / Iftar -->
+  <div class="main-box">
+    <div class="main-item">
+      <h2>🌙 Sehri (Fajr)</h2>
+      <h3 id="sehriTime">--:--</h3>
+      <p id="sehriCountdown">--</p>
+    </div>
+    <div class="main-item">
+      <h2>🌇 Iftar (Maghrib)</h2>
+      <h3 id="iftarTime">--:--</h3>
+      <p id="iftarCountdown">--</p>
+    </div>
+  </div>
+
+  <!-- Prayer boxes -->
+  <div class="prayers-box" id="rozaTime"></div>
+
+  <!-- Search -->
+  <div class="search-container">
+    <input id="cityName" placeholder="City (e.g. Karachi)" />
+    <input id="countryName" placeholder="Country (e.g. Pakistan)" />
+     <button id="loadBtn">Get Prayer Times</button>
+  </div>
+  <!-- <div class="alingment">
+      </div> -->
+</div>
+</div>
+</div>
+  <script src="./assets/js/app.js"></script>
+</body>
+</html>

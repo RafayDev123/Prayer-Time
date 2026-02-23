@@ -1,0 +1,109 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+
+.banner{
+    /* background: linear-gradient(to bottom, rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('../img/banner-background.avif'); */
+    background-image: url("../img/banner-background.avif");
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: cover;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+}
+
+.sub-banner{
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  padding: 60px;
+  min-height: 100vh;
+}
+
+.container {
+    width: 100%;
+    max-width: 77%;
+    margin: auto;
+}
+
+.main-box {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 40px;
+}
+
+.main-item {
+    background: #FFFFFF;
+    padding: 34px 20px;
+    border-radius: 16px;
+    text-align: center;
+    color: #000000;
+    flex: 1;
+    margin: 0 10px;
+}
+
+.main-item h2 {
+  margin-bottom: 10px;
+}
+
+.prayers-box {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  justify-content: center;
+  margin-bottom: 40px;
+}
+
+.card {
+  background: #FFFFFF;
+  padding: 30px 20px;
+  color: #000000;
+  border-radius: 14px;
+  width: 160px;
+  text-align: center;
+}
+
+.card.ongoing {
+  border-color: #22c55e;
+  background: #052e16;
+}
+
+.card.upcoming {
+  opacity: 0.9;
+}
+
+.card.passed {
+  opacity: 0.5;
+}
+
+.search-container {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 25px;
+}
+
+input, button {
+  padding: 14px;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+  width: 34%;
+}
+
+button {
+    background: #e0bf59;
+    color: #FFFFFF;
+    font-weight: 600;
+    cursor: pointer;
+    width: 23%;
+    font-size: 15px;
+    padding: 15px;
+}
+
+button:hover {
+  background: #b48f20;
+}
